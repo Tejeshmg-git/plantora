@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Community Success Stories | Plantora - Join the Movement</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icon Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <style>
+        .event-card {
+            background: var(--bg-card);
+            border-radius: 30px;
+            display: flex;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+            color: var(--text-main);
+        }
+
+        .event-date {
+            background: var(--accent);
+            color: white;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-width: 120px;
+        }
+
+        .event-info {
+            padding: 2rem;
+            flex: 1;
+        }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/icons/plantora_logo.svg">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32"
+                    style="margin-inline-end: 10px; vertical-align: middle;">
+                    <defs>
+                        <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1b5e20;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#f1f8e9" />
+                    <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70" stroke="#2e7d32"
+                        stroke-width="8" fill="none" stroke-linecap="round" />
+                    <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#leafGradient)" />
+                    <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#leafGradient)" opacity="0.6" />
+                </svg>
+                <span>Plantora</span>
+            </a>
+            <nav class="nav">
+                <div class="nav-item-dropdown">
+                    <a href="../index.html">Home <small
+                            style="font-size: 0.6rem; vertical-align: middle; margin-inline-start: 2px;"></small></a>
+                    <div class="dropdown-content">
+                        <a href="../index.html">Home V-01</a>
+                        <a href="index-v2.html">Home V-02</a>
+                    </div>
+                </div>
+                <a href="shop.html">Shop</a>
+                <a href="grow-methods.html">Methods</a>
+                <a href="guides.html">Guides</a>
+                <a href="about.html">Our Story</a>
+                <a href="community.html" class="active">Community</a>
+                <a href="contact.html">Contact us</a>
+                <a href="login.html" class="mobile-only">Login/Signin</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme"></button>
+                <button id="lang-toggle" class="icon-btn" aria-label="Toggle Language">RTL</button>
+                <a href="login.html" class="icon-btn" aria-label="Login">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                </a>
+                <button class="icon-btn" aria-label="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle Menu"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg></button><a href="cart.html" class="icon-btn" aria-label="View Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                        <path d="M3 6h18" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container fade-in">
+                <h1>50,000+ Urban Farmers,<br>One Shared Mission.</h1>
+                <p>From techies in Bangalore to families in Mumbai, the Plantora community is proving that you don't
+                    need a backyard to have a farm.</p>
+                <div class="hero-btns" style="margin-top: 2rem;">
+                    <a href="#premium-contact-form" class="btn btn-secondary"> Join the Community</a>
+                    <a href="shop.html" class="btn btn-outline btn-hero-outline">Support the Mission</a>
+                </div>
+                <div class="community-stats-grid">
+                    <div class="stat-card">
+                        <h2 class="stat-number">1.2M</h2>
+                        <p class="stat-label">Pods Harvested</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2 class="stat-number">450+</h2>
+                        <p class="stat-label">Events</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2 class="stat-number">14+</h2>
+                        <p class="stat-label">Cities</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grower highlights -->
+        <section class="container section-padding">
+            <div class="section-title">
+                <h2>Voices of the Garden</h2>
+            </div>
+
+            <div style="display: grid; gap: 6rem;">
+                <!-- Grower 1: Preeti -->
+                <div class="community-story-row">
+                    <div class="story-visual">
+                        <img src="../assets/images/comm-img/Grower of the Month.png" alt="Preeti's Balcony"
+                            class="story-img">
+                    </div>
+                    <div class="story-text fade-in delay-1">
+                        <span class="mini-badge accent">Grower of the Month</span>
+                        <h2>"I never knew basil could taste like THIS."</h2>
+                        <p>Meet Preeti, a software engineer who turned her 4th-floor balcony into an automated veggie
+                            sanctuary. Since joining Plantora, she's reduced her grocery bill by 20% and says her
+                            morning harvest routine is her "new meditation."</p>
+                        <a href="story-preeti.html" class="btn btn-outline">Read Her Story</a>
+                    </div>
+                </div>
+
+                <!-- Grower 2: Rahul -->
+                <div class="community-story-row reverse">
+                    <div class="story-text">
+                        <span class="mini-badge accent">Community Hero</span>
+                        <h2>"Sharing the harvest is better than growing it."</h2>
+                        <p>Rahul, a retired school teacher, started with one Small Kit and now manages a 12-system
+                            community garden in his society's common area. Every Sunday, he hosts a "Green Brunch" using
+                            100% home-grown produce.</p>
+                        <a href="story-rahul.html" class="btn btn-outline">Read His Story</a>
+                    </div>
+                    <div class="story-visual">
+                        <img src="../assets/images/comm-img/Rahul's Community garden.png" alt="Rahul's Community Garden"
+                            class="story-img">
+                    </div>
+                </div>
+
+                <!-- Grower 3: Sarah -->
+                <div class="community-story-row">
+                    <div class="story-visual">
+                        <img src="../assets/images/comm-img/Urban Innovator.png" alt="Sarah's Setup" class="story-img">
+                    </div>
+                    <div class="story-text">
+                        <span class="mini-badge primary">Urban Innovator</span>
+                        <h2>"Space was my biggest excuse. Not anymore."</h2>
+                        <p>Living in a studio apartment in Mumbai didn't stop Sarah. She used our Vertical Towers to
+                            grow 24 different herbs in just 2 square feet of space. Now, her kitchen is a literal jungle
+                            of edible greens.</p>
+                        <a href="story-sarah.html" class="btn btn-outline">Read Her Story</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Monthly Challenge -->
+        <section class="alternate-bg section-padding">
+            <div class="container">
+                <div class="challenge-brand-card">
+                    <h2 class="challenge-title">The #HarvestHappiness Challenge</h2>
+                    <p style="max-width: 700px; margin: 0 auto 3rem; opacity: 0.7;">This month we're celebrating the
+                        biggest lettuce harvests. Snap a photo of your salad, tag us on Instagram, and stand a chance to
+                        win a 1-year nutrient supply!</p>
+                    <div class="gallery-grid">
+                        <img src="../assets/images/comm-img/Harvest Happiness Challenge.jpg" alt="Harvest"
+                            style="width: 100%; height: 250px; object-fit: cover; border-radius: 20px;">
+                        <img src="../assets/images/comm-img/Harvest Happiness Challenge01.jpg" alt="Harvest"
+                            style="width: 100%; height: 250px; object-fit: cover; border-radius: 20px;">
+                        <img src="../assets/images/comm-img/Harvest Happiness Challenge02.jpg" alt="Harvest"
+                            style="width: 100%; height: 250px; object-fit: cover; border-radius: 20px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Events -->
+        <section class="container section-padding">
+            <div class="section-title">
+                <h2>Live Events & Workshops</h2>
+            </div>
+            <div class="event-card fade-in">
+                <div class="event-date">
+                    <span style="font-weight: 800; font-size: 2rem;">24</span>
+                    <span>OCT</span>
+                </div>
+                <div class="event-info">
+                    <h3>Winter Crop Prep: Webinar</h3>
+                    <p style="opacity: 0.6; margin: 0.5rem 0 1.5rem;">Join Dr. Green online for a deep dive into
+                        cold-weather indoor gardening settings.</p>
+                    <a href="event-registration.html" class="btn btn-secondary register-btn">Confirm My Spot</a>
+                </div>
+            </div>
+            <div class="event-card fade-in delay-1">
+                <div class="event-date">
+                    <span style="font-weight: 800; font-size: 2rem;">12</span>
+                    <span>NOV</span>
+                </div>
+                <div class="event-info">
+                    <h3>Bangalore Community Meetup</h3>
+                    <p style="opacity: 0.6; margin: 0.5rem 0 1.5rem;">Physical seed swap and system clinic at our
+                        Electronic City showroom.</p>
+                    <a href="event-registration.html?event=blr-meetup" class="btn btn-secondary register-btn">Save my
+                        Spot</a>
+                </div>
+            </div>
+            <div class="event-card fade-in delay-2">
+                <div class="event-date" style="background: #673ab7;">
+                    <span style="font-weight: 800; font-size: 2rem;">05</span>
+                    <span>DEC</span>
+                </div>
+                <div class="event-info">
+                    <h3>Pest Management 101: Live Demo</h3>
+                    <p style="opacity: 0.6; margin: 0.5rem 0 1.5rem;">Learn how to identify and treat common indoor
+                        pests using organic, kitchen-safe methods.</p>
+                    <a href="event-registration.html?event=pest-mgmt" class="btn btn-secondary register-btn">Confirm My
+                        Spot</a>
+                </div>
+            </div>
+            <div class="event-card fade-in delay-3">
+                <div class="event-date" style="background: #e91e63;">
+                    <span style="font-weight: 800; font-size: 2rem;">18</span>
+                    <span>DEC</span>
+                </div>
+                <div class="event-info">
+                    <h3>Holiday Harvest: Cooking Session</h3>
+                    <p style="opacity: 0.6; margin: 0.5rem 0 1.5rem;">Chef Vikram joins us to show how to use
+                        fresh-harvested basil and mint for festive cocktails.</p>
+                    <a href="event-registration.html?event=holiday-cook" class="btn btn-secondary register-btn">Join
+                        Webinar</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section-wrapper alternate-bg section-padding">
+            <div class="cta-internal-container">
+                <div class="cta-wrap light fade-in">
+                    <h2>Grow Your Community</h2>
+                    <p>Share the gift of green. Refer a friend and you both get ?500 off.</p>
+                    <div class="cta-btns">
+                        <div class="refer-box"
+                            style="width: 100%; max-width: 500px; display: flex; gap: 1rem; background: var(--bg-card); padding: 0.5rem; border-radius: 50px; border: 1px solid var(--border-color); color: var(--text-main); align-items: center;">
+                            <input type="text" id="referral-code" value="URBAN-HERO-99" readonly
+                                style="flex: 1; border: none; padding-inline-start: 1.5rem; font-weight: 700; color: var(--primary); background: transparent; min-width: 0;">
+                            <button id="copy-code-btn" class="btn" style="padding: 1rem 2rem; white-space: nowrap;">Copy
+                                Code</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global CTA Section -->
+        <section class="cta-section-wrapper section-padding">
+            <div class="cta-internal-container">
+                <div class="cta-wrap fade-in" style="width: 100%;">
+                    <h2>Ready to Harvest Happiness?</h2>
+                    <p style="margin-bottom: 3rem;">Join 50,000+ urban farmers and start your soil-free journey today.
+                    </p>
+                    <div class="cta-btns">
+                        <a href="shop.html" class="btn btn-secondary"
+                            style="background: white; color: var(--primary); display: inline-flex; align-items: center; justify-content: center;">Bundle
+                            & Save</a>
+                        <a href="community.html" class="btn btn-outline"
+                            style="border-color: white; color: white; display: inline-flex; align-items: center; justify-content: center;">Share
+                            Your Harvest</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand + Stats + Social -->
+                <div class="footer-col footer-col-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="30" height="30">
+                            <defs>
+                                <linearGradient id="ftrGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#81C784;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="45" fill="rgba(255,255,255,0.05)" />
+                            <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70"
+                                stroke="#81C784" stroke-width="8" fill="none" stroke-linecap="round" />
+                            <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#ftrGrad4)" />
+                            <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#ftrGrad4)" opacity="0.6" />
+                        </svg>
+                        <span>Plantora</span>
+                    </a>
+                    <p class="footer-tagline">Sustainable gardening for the modern urban home. Helping you harvest
+                        happiness twice as fast with zero waste.</p>
+                    <div class="footer-stats">
+                        <div class="footer-stat"><span class="footer-stat-num">50K+</span><span
+                                class="footer-stat-label">Active Growers</span></div>
+                        <div class="footer-stat"><span class="footer-stat-num">12M+</span><span
+                                class="footer-stat-label">Litres Saved</span></div>
+                        <div class="footer-stat"><span class="footer-stat-num">100+</span><span
+                                class="footer-stat-label">Cities Reached</span></div>
+                    </div>
+                    <p class="footer-community-heading">Join Our Growing Community</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 4s-1 1-4 1 5-2 5-2c-.78 2.4-2.59 4.31-4.85 5.31C19.83 21 7 21 7 21a11 11 0 0 1-7-2c1 0 2 0 3 0 5 0 9-3 9-3 0 0 1-1 1-1-5 1-8-3-8-3 0 0 1 0 2 0 4 0 7-2 7-2 0 0-1-1-1-1-4-1-6-5-6-5 0 0 1 0 2 0 3 1 6 0 6 0 0 0-3-1-4-4-4-4 0 0 1 0 2 0 3 1 5-2 5-2z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z">
+                                </path>
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li class="footer-dropdown">
+                            <a href="javascript:void(0)">Home <small style="font-size:0.6rem;">&#9660;</small></a>
+                            <ul class="footer-dropdown-menu">
+                                <li><a href="../index.html">Home V-01</a></li>
+                                <li><a href="index-v2.html">Home V-02</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="grow-methods.html">Methods</a></li>
+                        <li><a href="guides.html">Guides</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Support -->
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="guides.html">Learning Center</a></li>
+                        <li><a href="contact.html">Help Desk</a></li>
+                        <li><a href="login.html">My Account</a></li>
+                        <li><a href="404.html">Report a Bug</a></li>
+                        <li><a href="event-registration.html">Events</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Newsletter -->
+                <div class="footer-col footer-col-newsletter">
+                    <h4>Newsletter</h4>
+                    <p class="newsletter-desc">Get growing tips, new product launches and community updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button class="btn btn-secondary" type="submit">Join</button>
+                    </form>
+                    <p class="newsletter-micro">No spam. Just growing tips.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Plantora. Harvest happiness at home.</p>
+                <div class="footer-bottom-links">
+                    <a href="404.html" class="error-footer-link">Broken Link? Report 404</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

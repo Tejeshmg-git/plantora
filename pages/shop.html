@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Shop | Plantora - Premium Urban Gardening Kits</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icon Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="icon" type="image/svg+xml" href="../assets/images/icons/plantora_logo.svg">
+</head>
+
+<body class="shop-page">
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32"
+                    style="margin-inline-end: 10px; vertical-align: middle;">
+                    <defs>
+                        <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1b5e20;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#f1f8e9" />
+                    <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70" stroke="#2e7d32"
+                        stroke-width="8" fill="none" stroke-linecap="round" />
+                    <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#leafGradient)" />
+                    <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#leafGradient)" opacity="0.6" />
+                </svg>
+                <span>Plantora</span>
+            </a>
+            <nav class="nav">
+                <div class="nav-item-dropdown">
+                    <a href="../index.html">Home <small
+                            style="font-size: 0.6rem; vertical-align: middle; margin-inline-start: 2px;"></small></a>
+                    <div class="dropdown-content">
+                        <a href="../index.html">Home V-01</a>
+                        <a href="index-v2.html">Home V-02</a>
+                    </div>
+                </div>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="grow-methods.html">Methods</a>
+                <a href="guides.html">Guides</a>
+                <a href="about.html">Our Story</a>
+                <a href="community.html">Community</a>
+                <a href="contact.html">Contact us</a>
+                <a href="login.html" class="mobile-only">Login/Signin</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme"></button>
+                <button id="lang-toggle" class="icon-btn" aria-label="Toggle Language">RTL</button>
+                <a href="login.html" class="icon-btn" aria-label="Login">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                </a>
+                <button class="icon-btn" aria-label="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle Menu"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg></button><a href="cart.html" class="icon-btn" aria-label="View Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                        <path d="M3 6h18" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="breadcrumbs" style="opacity: 0.8; font-size: 0.9rem;">Home &gt; Shop
+                </div>
+                <h1>All Systems & Accessories</h1>
+                <p>Curated solutions for every harvest style.</p>
+                <div class="hero-btns" style="margin-top: 2rem;">
+                    <a href="#hydroponic-kit" class="btn btn-secondary"><i data-lucide="shopping-cart"
+                            style="margin-inline-end: 8px;"></i> Shop Kits</a>
+                    <a href="#nutrients" class="btn btn-outline btn-hero-outline"><i data-lucide="flask-conical"
+                            style="margin-inline-end: 8px;"></i> Browse Nutrients</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter & Sorting Toolbar -->
+        <div class="container"
+            style="padding: 2rem 0; display: flex; flex-direction: column; gap: 2rem; border-bottom: 1px solid var(--border-color);">
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                    <span style="font-weight: 700;">Categories:</span>
+                    <a href="#" class="tag active" data-filter="all">All Items</a>
+                    <a href="#" class="tag" data-filter="kit">Hydro-Kits</a>
+                    <a href="#" class="tag" data-filter="nutrients">Nutrients</a>
+                    <a href="#" class="tag" data-filter="accessories">Accessories</a>
+                    <a href="#" class="tag" data-filter="seeds">Seeds</a>
+                </div>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <button class="btn btn-outline" id="shop-filter-btn" style="padding: 0.5rem 1.5rem;">Advanced
+                        Filters</button>
+                    <select
+                        style="padding: 0.5rem 1rem; border-radius: 5px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-main);">
+                        <option>Best Selling</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            <p style="opacity: 0.6; font-size: 0.9rem;">Showing results for refined selection</p>
+        </div>
+
+        <div class="container section-padding">
+            <div class="product-grid">
+                <!-- 9 Products -->
+                <div class="product-card" data-category="kit">
+                    <div class="product-img">
+                        <img src="../assets/images/NFT Hydroponic Kit.jpg" alt="Product">
+                    </div>
+                    <h3>NFT Hydroponic Kit</h3>
+                    <p>Best for leafy greens.</p>
+                    <div class="price-row">
+                        <span class="price">₹2,499</span>
+                        <a href="cart.html" class="btn-add-mini" aria-label="Add to Cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                <path d="M3 6h18"></path>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-category="kit">
+                    <div class="product-img">
+                        <img src="../assets/images/DWC Starter Bucket.jpg" alt="Product">
+                    </div>
+                    <h3>DWC Starter Bucket</h3>
+                    <p>Classic single plant setup.</p>
+                    <div class="price-row">
+                        <span class="price">₹1,899</span>
+                        <a href="cart.html" class="btn-add-mini" aria-label="Add to Cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                <path d="M3 6h18"></path>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-category="nutrients">
+                    <div class="product-img">
+                        <img src="../assets/images/Nutrient Mix Pack.jpg" alt="Product">
+                    </div>
+                    <h3>Nutrient Mix Pack</h3>
+                    <p>All-in-one nutrition.</p>
+                    <div class="price-row">
+                        <span class="price">₹750</span>
+                        <a href="cart.html" class="btn-add-mini" aria-label="Add to Cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                <path d="M3 6h18"></path>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-category="accessories">
+                    <div class="product-img">
+                        <img src="../assets/images/Net Pots Set.jpg" alt="Product">
+                    </div>
+                    <h3>Net Pots Set</h3>
+                    <p>Durable mesh pots.</p>
+                    <div class="price-row">
+                        <span class="price">₹399</span>
+                        <a href="cart.html" class="btn-add-mini" aria-label="Add to Cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                <path d="M3 6h18"></path>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-category="nutrients">
+                    <div class="product-img">
+                        <img src="../assets/images/Organic Potting Mix.jpg" alt="Product">
+                    </div>
+                    <h3>Organic Potting Mix</h3>
+                    <p>Premium soil mix.</p>
+                    <div class="price-row">
+                        <span class="price">₹850</span>
+                        <a href="cart.html" class="btn-add-mini" aria-label="Add to Cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                <path d="M3 6h18"></path>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-category="kit">
+                    <div class="product-img">
+                        <img src="../assets/images/Microgreens Kit.jpg" alt="Product">
+                    </div>
+                    <h3>Microgreens Kit</h3>
+                    <p>Quick harvest greens.</p>
+                    <div class="price-row">
+                        <span class="price">₹999</span>
+                        <a href="cart.html" class="btn-add-mini" aria-label="Add to Cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                <path d="M3 6h18"></path>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-category="seeds">
+                    <div class="product-img">
+                        <img src="../assets/images/Herb Seed Mix.png" alt="Product">
+                    </div>
+                    <h3>Herb Seed Mix</h3>
+                    <p>Basil, Mint, Parsley.</p>
+                    <div class="price-row">
+                        <span class="price">₹450</span>
+                        <a href="cart.html" class="btn-add-mini" aria-label="Add to Cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                <path d="M3 6h18"></path>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card" data-category="kit">
+                    <div class="product-img">
+                        <img src="../assets/images/Vertical Tower Kit.jpg" alt="Product">
+                    </div>
+                    <h3>Vertical Tower Kit</h3>
+                    <p>36-plant sky farm.</p>
+                    <div class="price-row">
+                        <span class="price">₹12,499</span>
+                        <a href="cart.html" class="btn-add-mini" aria-label="Add to Cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                <path d="M3 6h18"></path>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="../assets/images/Smart Sensor Hub.jpg" alt="Product">
+                    </div>
+                    <h3>Smart Sensor Hub</h3>
+                    <p>Nutrient & pH Monitoring.</p>
+                    <div class="price-row">
+                        <span class="price">₹3,299</span>
+                        <a href="cart.html" class="btn-add-mini" aria-label="Add to Cart">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                                <path d="M3 6h18"></path>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <!-- Trust Badges Strip -->
+        <section class="alternate-bg"
+            style="padding: 4rem 0; border-top: 1px solid #eee; border-bottom: 1px solid #eee;">
+            <div class="container"
+                style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 2rem; text-align: center;">
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="truck" style="color: #2196f3; width: 32px; height: 32px;"></i>
+                    <strong>Free Express Delivery</strong>
+                    <p style="font-size: 0.8rem; opacity: 0.6;">On orders above ₹1,999</p>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="shield-check" style="color: #4caf50; width: 32px; height: 32px;"></i>
+                    <strong>1 Year Warranty</strong>
+                    <p style="font-size: 0.8rem; opacity: 0.6;">Full support on all electronics</p>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="lock" style="color: #ff9800; width: 32px; height: 32px;"></i>
+                    <strong>Secure Checkout</strong>
+                    <p style="font-size: 0.8rem; opacity: 0.6;">256-bit SSL encrypted payments</p>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="refresh-ccw" style="color: #f44336; width: 32px; height: 32px;"></i>
+                    <strong>Easy Returns</strong>
+                    <p style="font-size: 0.8rem; opacity: 0.6;">30-day "No Seed Left Behind" policy</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Help -->
+        <section class="cta-section-wrapper section-padding">
+            <div class="cta-internal-container">
+                <div class="cta-wrap light fade-in">
+                    <span class="mini-badge"
+                        style="background: var(--primary); color: white; border: none; margin: 0 auto 1.5rem; display: block; width: fit-content;">Expert
+                        Advice</span>
+                    <h2 style="font-size: 3rem; margin-bottom: 2rem;">Not sure which kit to choose?</h2>
+                    <p style="max-width: 800px;">Our Gardening AI and human botanical experts are here to help you
+                        select the perfect system based on your apartment size, available sunlight, and the crops you
+                        want to grow.</p>
+                    <div class="cta-btns">
+                        <a href="contact.html" class="btn btn-primary" style="padding: 1.2rem 2.5rem;">Talk to a
+                            Botanist</a>
+                        <a href="event-registration.html" class="btn btn-outline"
+                            style="padding: 1.2rem 2.5rem; border-color: var(--primary); color: var(--primary);">Take
+                            the
+                            Growth Quiz</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Global CTA Section -->
+        <section class="cta-section-wrapper section-padding">
+            <div class="cta-internal-container">
+                <div class="cta-wrap fade-in" style="width: 100%;">
+                    <h2>Ready to Harvest Happiness?</h2>
+                    <p style="margin-bottom: 3rem;">Join 50,000+ urban farmers and start your soil-free journey today.
+                    </p>
+                    <div class="cta-btns">
+                        <a href="shop.html" class="btn btn-secondary"
+                            style="background: white; color: var(--primary); display: inline-flex; align-items: center; justify-content: center;">Build
+                            My Kit</a>
+                        <a href="community.html" class="btn btn-outline"
+                            style="border-color: white; color: white; display: inline-flex; align-items: center; justify-content: center;">Join
+                            the Movement</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand + Stats + Social -->
+                <div class="footer-col footer-col-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="30" height="30">
+                            <defs>
+                                <linearGradient id="ftrGrad21" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#81C784;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="45" fill="rgba(255,255,255,0.05)" />
+                            <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70"
+                                stroke="#81C784" stroke-width="8" fill="none" stroke-linecap="round" />
+                            <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#ftrGrad21)" />
+                            <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#ftrGrad21)" opacity="0.6" />
+                        </svg>
+                        <span>Plantora</span>
+                    </a>
+                    <p class="footer-tagline">Sustainable gardening for the modern urban home. Helping you harvest
+                        happiness twice as fast with zero waste.</p>
+                    <div class="footer-stats">
+                        <div class="footer-stat"><span class="footer-stat-num">50K+</span><span
+                                class="footer-stat-label">Active Growers</span></div>
+                        <div class="footer-stat"><span class="footer-stat-num">12M+</span><span
+                                class="footer-stat-label">Litres Saved</span></div>
+                        <div class="footer-stat"><span class="footer-stat-num">100+</span><span
+                                class="footer-stat-label">Cities Reached</span></div>
+                    </div>
+                    <p class="footer-community-heading">Join Our Growing Community</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 4s-1 1-4 1 5-2 5-2c-.78 2.4-2.59 4.31-4.85 5.31C19.83 21 7 21 7 21a11 11 0 0 1-7-2c1 0 2 0 3 0 5 0 9-3 9-3 0 0 1-1 1-1-5 1-8-3-8-3 0 0 1 0 2 0 4 0 7-2 7-2 0 0-1-1-1-1-4-1-6-5-6-5 0 0 1 0 2 0 3 1 6 0 6 0 0 0-3-1-4-4-4-4 0 0 1 0 2 0 3 1 5-2 5-2z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z">
+                                </path>
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li class="footer-dropdown">
+                            <a href="javascript:void(0)">Home <small style="font-size:0.6rem;">&#9660;</small></a>
+                            <ul class="footer-dropdown-menu">
+                                <li><a href="../index.html">Home V-01</a></li>
+                                <li><a href="index-v2.html">Home V-02</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="grow-methods.html">Methods</a></li>
+                        <li><a href="guides.html">Guides</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Support -->
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="guides.html">Learning Center</a></li>
+                        <li><a href="contact.html">Help Desk</a></li>
+                        <li><a href="login.html">My Account</a></li>
+                        <li><a href="404.html">Report a Bug</a></li>
+                        <li><a href="event-registration.html">Events</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Newsletter -->
+                <div class="footer-col footer-col-newsletter">
+                    <h4>Newsletter</h4>
+                    <p class="newsletter-desc">Get growing tips, new product launches and community updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button class="btn btn-secondary" type="submit">Join</button>
+                    </form>
+                    <p class="newsletter-micro">No spam. Just growing tips.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Plantora. Harvest happiness at home.</p>
+                <div class="footer-bottom-links">
+                    <a href="404.html" class="error-footer-link">Broken Link? Report 404</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

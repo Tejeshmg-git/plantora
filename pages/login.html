@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login | Plantora - Harvest Happiness</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icon Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="icon" type="image/svg+xml" href="../assets/images/icons/plantora_logo.svg">
+    <!-- Falling back to a guess or standard path -->
+    <style>
+        .login-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f8fcf8;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .login-page::before {
+            content: '';
+            position: absolute;
+            top: -10%;
+            right: -10%;
+            width: 40%;
+            height: 40%;
+            background: radial-gradient(circle, rgba(46, 125, 50, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .login-card {
+            background: white;
+            width: 100%;
+            max-width: 450px;
+            padding: 3.5rem;
+            border-radius: 40px;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.05);
+            position: relative;
+            z-index: 10;
+            border: 1px solid rgba(0, 0, 0, 0.02);
+            text-align: center;
+        }
+
+        .login-logo {
+            margin-bottom: 2.5rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--dark);
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .login-card h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        .login-card p {
+            opacity: 0.6;
+            margin-bottom: 3rem;
+        }
+
+        .input-group {
+            text-align: start;
+            margin-bottom: 1.5rem;
+        }
+
+        .input-group label {
+            display: block;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 1.2rem;
+            border: 1px solid #eee;
+            border-radius: 18px;
+            background: #fcfcfc;
+            transition: var(--transition);
+            font-family: inherit;
+        }
+
+        .input-group input:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 10px 30px rgba(46, 125, 50, 0.05);
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 18px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-top: 1rem;
+        }
+
+        .login-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(46, 125, 50, 0.2);
+        }
+
+        .divider {
+            margin: 2rem 0;
+            position: relative;
+            opacity: 0.2;
+        }
+
+        .divider::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 100%;
+            height: 1px;
+            background: black;
+        }
+
+        .divider span {
+            background: white;
+            padding: 0 1rem;
+            position: relative;
+            z-index: 5;
+            font-size: 0.8rem;
+        }
+
+        .social-login {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .social-btn {
+            padding: 1rem;
+            border: 1px solid #eee;
+            border-radius: 15px;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .social-btn:hover {
+            background: #f9f9f9;
+        }
+
+        .login-footer {
+            margin-top: 2rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .login-footer a {
+            color: var(--primary);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        [data-theme="dark"] .login-page {
+            background: #0a0a0a;
+        }
+
+        [data-theme="dark"] .login-card {
+            background: #151515;
+            border-color: #222;
+        }
+
+        [data-theme="dark"] .login-card h1 {
+            color: white;
+        }
+
+        [data-theme="dark"] .input-group input {
+            background: #1a1a1a;
+            border-color: #222;
+            color: white;
+        }
+
+        [data-theme="dark"] .social-btn {
+            background: #1a1a1a;
+            border-color: #222;
+            color: white;
+        }
+
+        [data-theme="dark"] .divider::before {
+            background: white;
+        }
+
+        [data-theme="dark"] .divider span {
+            background: #151515;
+        }
+
+        @media (max-width: 768px) {
+            .header .container {
+                padding: 0 1.5rem;
+            }
+
+            .login-page {
+                padding: 6rem 1rem 2rem;
+                align-items: flex-start;
+            }
+
+            .login-card {
+                padding: 2.5rem 1.5rem;
+                border-radius: 30px;
+            }
+
+            .login-card h1 {
+                font-size: 1.8rem;
+            }
+
+            .login-logo {
+                margin-bottom: 2rem;
+            }
+
+            .social-login {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar removed for login page as per requirement -->
+
+    <div class="login-page">
+        <div class="login-card fade-in">
+            <a href="../index.html" class="login-logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="40" height="40">
+                    <defs>
+                        <linearGradient id="leafGradientLoginCard" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1b5e20;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#f1f8e9" />
+                    <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70" stroke="#2e7d32"
+                        stroke-width="8" fill="none" stroke-linecap="round" />
+                    <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#leafGradientLoginCard)" />
+                    <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#leafGradientLoginCard)" opacity="0.6" />
+                </svg>
+                <span>Plantora</span>
+            </a>
+            <h1>Welcome Back</h1>
+            <p>Grow your urban oasis together.</p>
+
+            <div class="social-login">
+                <button class="social-btn">
+                    <img src="https://www.google.com/favicon.ico" width="16" height="16" alt="Google">
+                    Google
+                </button>
+                <button class="social-btn">
+                    <img src="https://www.facebook.com/favicon.ico" width="16" height="16" alt="Facebook">
+                    Facebook
+                </button>
+            </div>
+
+            <div class="divider"><span>OR CONTINUE WITH EMAIL</span></div>
+
+            <form action="index.html">
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="arjun@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" required>
+                </div>
+
+                <div style="text-align: right; margin-bottom: 2rem;">
+                    <a href="#"
+                        style="font-size: 0.85rem; color: var(--primary); text-decoration: none; font-weight: 600;">Forgot
+                        Password?</a>
+                </div>
+
+                <button type="submit" class="login-btn">Sign In</button>
+            </form>
+
+            <div class="login-footer">
+                Don't have an account? <a href="contact.html">Connect with us</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

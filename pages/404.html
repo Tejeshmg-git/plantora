@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>404 - Page Not Found | Plantora</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .error-page {
+            height: 100vh;
+            padding: 10rem 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: var(--bg-main);
+            color: var(--text-main);
+        }
+
+        .error-content h1 {
+            font-size: 8rem;
+            color: var(--primary);
+            margin-bottom: 0;
+        }
+
+        .error-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .error-content p {
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            opacity: 0.7;
+        }
+
+        .error-img {
+            font-size: 5rem;
+            margin-bottom: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .error-content h1 {
+                font-size: 5rem;
+            }
+
+            .error-content h2 {
+                font-size: 1.8rem;
+            }
+
+            .error-content p {
+                font-size: 1rem;
+            }
+
+            .error-page {
+                height: auto;
+                padding: 10rem 0 6rem;
+            }
+        }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/icons/plantora_logo.svg">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32"
+                    style="margin-inline-end: 10px; vertical-align: middle;">
+                    <defs>
+                        <linearGradient id="leafGradient404" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1b5e20;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#f1f8e9" />
+                    <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70" stroke="#2e7d32"
+                        stroke-width="8" fill="none" stroke-linecap="round" />
+                    <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#leafGradient404)" />
+                    <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#leafGradient404)" opacity="0.6" />
+                </svg>
+                <span>Plantora</span>
+            </a>
+            <div class="nav-actions" style="margin-inline-start: auto;">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme"></button>
+                <button id="lang-toggle" class="icon-btn" aria-label="Toggle Language">RTL</button>
+                <a href="login.html" class="icon-btn" aria-label="Login">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="error-page">
+        <div class="error-content container fade-in visible">
+            <div class="error-img"></div>
+            <h1>404</h1>
+            <h2>Oops! You've strayed from the path.</h2>
+            <p>The page you're looking for might have been moved, deleted, or never existed. <br>Let's get you back to
+                the garden.</p>
+            <div class="hero-btns" style="justify-content: center; display: flex; gap: 1rem;">
+                <a href="../index.html" class="btn"> Back Home</a>
+                <a href="shop.html" class="btn btn-outline"> Go Shopping</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Our Story | Plantora - From Garage to Greens</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icon Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="icon" type="image/svg+xml" href="../assets/images/icons/plantora_logo.svg">
+    <style>
+        /* ✅ 1. Mobile-First Base Styles (Mobile < 768px) */
+        :root {
+            --section-gap: 48px;
+            --container-max: 1250px;
+            --grid-gap: 32px;
+        }
+
+        main {
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+        .section-padding {
+            padding: var(--section-gap) 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
+
+        /* Story-specific container for content body if different */
+        .story-container {
+            width: 100%;
+            max-width: 1250px;
+            margin: 0 auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+
+
+        /* Founder Section */
+        .founder-section {
+            display: flex;
+            flex-direction: column;
+            gap: var(--grid-gap);
+        }
+
+        .founder-img-wrap {
+            width: 100%;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            aspect-ratio: 1/1;
+            max-height: 480px;
+            background: transparent;
+            align-self: center;
+        }
+
+        .founder-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 15%;
+            display: block;
+            border-radius: 0;
+            /* Let wrapper handle radius */
+        }
+
+        .founder-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            align-items: flex-start;
+            justify-content: center;
+            align-self: center;
+        }
+
+        .quote-block {
+            border-left: 4px solid var(--primary);
+            padding: 1.5rem;
+            background: var(--bg-card);
+            font-style: italic;
+            border-radius: 0 15px 15px 0;
+            margin: 1rem 0;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Mission & Stats */
+        .mission-grid {
+            display: flex;
+            flex-direction: column;
+            gap: var(--grid-gap);
+            align-items: center;
+            text-align: center;
+        }
+
+        .mission-text {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+        }
+
+        .mission-text h2,
+        .mission-text p {
+            text-align: center !important;
+        }
+
+        .stats-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            width: 100%;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            padding: 2rem 1.5rem;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px solid var(--border-color);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .stat-card h3 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        [data-theme="dark"] .stat-card h3 {
+            color: var(--secondary);
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1px;
+            opacity: 0.9;
+            color: var(--text-muted);
+        }
+
+        [data-theme="dark"] .stat-label {
+            color: var(--text-muted);
+            opacity: 1;
+        }
+
+        /* Timeline Section */
+        .timeline-container {
+            position: relative;
+            padding: 0.5rem 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-inline-start: 2rem;
+            border-left: 2px solid var(--border-color);
+            padding-bottom: 1.5rem;
+        }
+
+        .timeline-item:last-child {
+            padding-bottom: 0;
+            border-left-color: transparent;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+
+        .timeline-year {
+            font-weight: 880;
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .timeline-item h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Technology Section */
+        .tech-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--grid-gap);
+            align-items: stretch;
+        }
+
+        .tech-card {
+            padding: 2.5rem;
+            background: var(--bg-card);
+            border-radius: 25px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .tech-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        /* Team Section Enhancement */
+        .team-section {
+            background: #fbfbfb;
+            /* Subtle contrast */
+        }
+
+        [data-theme="dark"] .team-section {
+            background: #121812;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--grid-gap);
+            margin-top: 3rem;
+        }
+
+        .team-card {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        .team-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            border: 4px solid var(--bg-main);
+            flex-shrink: 0;
+        }
+
+        .team-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .team-card h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        .team-card p {
+            margin-bottom: 0;
+        }
+
+        /* Testimonials */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--grid-gap);
+            align-items: stretch;
+        }
+
+        .testi-card {
+            background: var(--bg-card);
+            padding: 2.5rem;
+            border-radius: 25px;
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .testi-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .testi-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+
+
+        /* ? 2. Tablet Layout (768px – 1024px) */
+        @media (min-width: 768px) {
+            :root {
+                --section-gap: 64px;
+                --grid-gap: 32px;
+            }
+
+            .about-hero h1 {
+                font-size: 3.5rem;
+            }
+
+            .header .container {
+                display: flex;
+                flex-wrap: nowrap;
+                align-items: center;
+                justify-content: space-between;
+                gap: 2rem;
+            }
+
+            .nav {
+                flex-shrink: 0;
+                white-space: nowrap;
+            }
+
+            .founder-section {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+                gap: 4rem;
+            }
+        }
+
+        /* ? 3. Laptop & Desktop Layout (>1024px) */
+        @media (min-width: 1024px) {
+            :root {
+                --section-gap: 80px;
+                --grid-gap: 40px;
+            }
+
+            .mission-grid {
+                display: grid;
+                grid-template-columns: 60% 40%;
+                gap: 5rem;
+                align-items: center;
+            }
+
+            .mission-text {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .mission-text h2,
+            .mission-text p {
+                text-align: center !important;
+            }
+
+            [dir="rtl"] .mission-text,
+            [dir="rtl"] .mission-text h2,
+            [dir="rtl"] .mission-text p {
+                text-align: center !important;
+            }
+
+            .founder-section {
+                grid-template-columns: 45% 55%;
+                align-items: center;
+                gap: 4rem;
+            }
+
+            .founder-img-wrap {
+                max-width: none;
+                max-height: 480px;
+            }
+
+            .founder-img-wrap img {
+                max-height: 480px;
+                object-position: center 15%;
+            }
+
+            .timeline-container {
+                flex-direction: row;
+                border-left: none;
+                padding-top: 3rem;
+                gap: 0;
+            }
+
+            .timeline-item {
+                flex: 1;
+                padding-inline-start: 0;
+                padding-top: 2rem;
+                border-left: none;
+                border-top: 2px solid var(--border-color);
+                text-align: center;
+                padding-bottom: 0;
+            }
+
+            .timeline-item::before {
+                left: 50%;
+                top: -9px;
+                transform: translateX(-50%);
+            }
+
+            .tech-grid,
+            .testimonial-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .values-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: var(--grid-gap);
+            }
+
+            .cta-btns {
+                flex-direction: row;
+                max-width: none;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32"
+                    style="margin-inline-end: 10px; vertical-align: middle;">
+                    <defs>
+                        <linearGradient id="leafGradientAboutHeader" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1b5e20;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#f1f8e9" />
+                    <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70" stroke="#2e7d32"
+                        stroke-width="8" fill="none" stroke-linecap="round" />
+                    <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#leafGradientAboutHeader)" />
+                    <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#leafGradientAboutHeader)" opacity="0.6" />
+                </svg>
+                <span>Plantora</span>
+            </a>
+            <nav class="nav">
+                <div class="nav-item-dropdown">
+                    <a href="../index.html">Home <small
+                            style="font-size: 0.6rem; vertical-align: middle; margin-inline-start: 2px;"></small></a>
+                    <div class="dropdown-content">
+                        <a href="../index.html">Home V-01</a>
+                        <a href="index-v2.html">Home V-02</a>
+                    </div>
+                </div>
+                <a href="shop.html">Shop</a>
+                <a href="grow-methods.html">Methods</a>
+                <a href="guides.html">Guides</a>
+                <a href="about.html" class="active">Our Story</a>
+                <a href="community.html">Community</a>
+                <a href="contact.html">Contact us</a>
+                <a href="login.html" class="mobile-only">Login/Signin</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme"></button>
+                <button id="lang-toggle" class="icon-btn" aria-label="Toggle Language">RTL</button>
+                <a href="login.html" class="icon-btn" aria-label="Login">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                </a>
+                <button class="icon-btn" aria-label="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle Menu"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg></button><a href="cart.html" class="icon-btn" aria-label="View Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                        <path d="M3 6h18" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section class="hero-section">
+            <div class="container fade-in">
+                <span class="mini-badge"
+                    style="background: var(--accent); color: white; border: none; margin-bottom: 1.5rem; display: inline-block;">Established
+                    2021</span>
+                <h1>Turning Concrete Jungles into <br>Productivity Gardens.</h1>
+                <p>Plantora was born from a simple observation: modern apartments have plenty of light but zero soil. We
+                    changed the rules of engagement with nature.</p>
+                <div class="hero-btns">
+                    <a href="shop.html" class="btn btn-secondary"><i data-lucide="shopping-bag"
+                            style="margin-inline-end: 8px;"></i> Shop the Collection</a>
+                    <a href="community.html" class="btn btn-outline btn-hero-outline"><i data-lucide="users"
+                            style="margin-inline-end: 8px;"></i> Join the Community</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Founder Story Section -->
+        <section class="section-padding">
+            <div class="container founder-section">
+                <div class="founder-img-wrap fade-in">
+                    <img src="../assets/images/Our Story-imgs/Arjun Mehta.jpg" alt="Founder Story">
+                </div>
+                <div class="founder-content fade-in delay-1">
+                    <span class="mini-badge">Our Roots</span>
+                    <h2>A Garage, A Goal, and A Green Thumb.</h2>
+                    <p>It began in a small garage in Bangalore. Our founder, Arjun Mehta, noticed that while city
+                        dwellers craved fresh produce, they lacked the space and time for traditional gardening.</p>
+                    <div class="quote-block">
+                        "Nature shouldn't be a destination you visit on weekends. It should be the first thing you see
+                        when you wake up in your kitchen."
+                        <br><br><strong>— Arjun Mehta, Founder</strong>
+                    </div>
+                    <p>Together with Dr. Sarah Green, they engineered a system that removes the complexity of soil and
+                        replaces it with intelligent, automated nutrition.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Mission + Stats -->
+        <section class="alternate-bg section-padding">
+            <div class="container mission-grid">
+                <div class="mission-text fade-in">
+                    <span class="mini-badge">Our Purpose</span>
+                    <h2>1 Million Windowsill Farms.</h2>
+                    <p>We believe everyone should have access to fresh, pesticide-free food regardless of their pin
+                        code. We've optimized every drop of water and every watt of light to make urban farming
+                        effortless.</p>
+                    <div class="stats-cards" style="margin-top: 2rem;">
+                        <div class="stat-card">
+                            <h3>50k+</h3>
+                            <div class="stat-label">Active Growers</div>
+                        </div>
+                        <div class="stat-card">
+                            <h3>12M+</h3>
+                            <div class="stat-label">Litres Water Saved</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mission-image fade-in delay-1">
+                    <img src="../assets/images/Our Story-imgs/Windowsill farms.jpg" alt="Mission Vision"
+                        style="width: 100%; border-radius: 30px; box-shadow: var(--shadow);">
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Timeline Section -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-title" style="text-align: center;">
+                    <h2>Our Journey So Far</h2>
+                </div>
+                <div class="timeline-container fade-in">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2021</div>
+                        <h4>The Seed is Sown</h4>
+                        <p>Founded in Bangalore with our first 10 prototype kits.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2022</div>
+                        <h4>1,000 Gardens</h4>
+                        <p>Reached our first major milestone of happy urban farmers.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2023</div>
+                        <h4>IoT Intelligence</h4>
+                        <p>Launched the Plantora App with smart nutrient sensors.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2024</div>
+                        <h4>The Green Hub</h4>
+                        <p>Expanding our community to 50,000+ growers nationwide.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Core Missions -->
+        <section class="alternate-bg section-padding">
+            <div class="container" style="display: flex; flex-direction: column; align-items: center; gap: 5rem;">
+                <div class="core-mission-block" style="max-width: 800px; text-align: center; width: 100%;">
+                    <h2 style="text-align: center;">Zero Waste Nutrition</h2>
+                    <p style="text-align: center;">We are committed to a circular economy. Our goal is to eliminate
+                        single-use plastics from the
+                        grocery chain by providing reusable, compostable growing solutions that last a lifetime.</p>
+                </div>
+                <div class="core-mission-block" style="max-width: 800px; text-align: center; width: 100%;">
+                    <h2 style="text-align: center;">The Future of Flavor</h2>
+                    <p style="text-align: center;">Food shouldn't just be fuel. We are preserving heirloom seed
+                        varieties and making
+                        high-intensity flavor profiles accessible to every kitchen, regardless of size.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. What Drives Us -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-title">
+                    <h2>What Drives Us</h2>
+                </div>
+                <div class="values-grid">
+                    <div class="tech-card fade-in">
+                        <span class="tech-icon"><i data-lucide="globe" style="color: #2196f3;"></i></span>
+                        <h3>Planet First</h3>
+                        <p>Kits are made from 40% recycled ocean plastics and are 100% recyclable at end of life.</p>
+                    </div>
+                    <div class="tech-card fade-in delay-1">
+                        <span class="tech-icon"><i data-lucide="lightbulb" style="color: #ffc107;"></i></span>
+                        <h3>Innovation</h3>
+                        <p>We hold 14 patents in low-noise water pump technology and energy-efficient cooling.</p>
+                    </div>
+                    <div class="tech-card fade-in delay-2">
+                        <span class="tech-icon"><i data-lucide="eye" style="color: #4caf50;"></i></span>
+                        <h3>Transparency</h3>
+                        <p>From seed sourcing to nutrient analysis, we hide nothing from our community.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Technology Section -->
+        <section class="alternate-bg section-padding">
+            <div class="container">
+                <div class="section-title" style="text-align: center;">
+                    <h2>The Science of Growing</h2>
+                    <p style="max-width: 700px; margin: 0 auto;">Our secret isn't just magic—it's engineering. We've
+                        optimized the plant lifecycle for speed, health, and flavor.</p>
+                </div>
+                <div class="tech-grid" style="margin-top: 4rem;">
+                    <div class="tech-card fade-in">
+                        <span class="tech-icon"><i data-lucide="droplet" style="color: #03a9f4;"></i></span>
+                        <h3>Smart Water Monitoring</h3>
+                        <p>Real-time PH and nutrient sensors ensure your plants are never hungry or thirsty.</p>
+                    </div>
+                    <div class="tech-card fade-in delay-1">
+                        <span class="tech-icon"><i data-lucide="sun" style="color: #ff9800;"></i></span>
+                        <h3>Energy Efficient LED</h3>
+                        <p>Custom spectrum lighting that mimics a perfect spring day while using minimal power.</p>
+                    </div>
+                    <div class="tech-card fade-in delay-2">
+                        <span class="tech-icon"><i data-lucide="zap" style="color: #ffc107;"></i></span>
+                        <h3>Nutrient Optimization</h3>
+                        <p>Precise delivery of 13 essential minerals directly to the root system for 3x faster growth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Team Section -->
+        <section class="section-padding team-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Meet the Team</h2>
+                </div>
+                <div class="team-grid">
+                    <div class="team-card fade-in">
+                        <div class="team-photo">
+                            <img src="../assets/images/Our Story-imgs/Arjun Mehta.jpg" alt="Arjun Mehta">
+                        </div>
+                        <h4>Arjun Mehta</h4>
+                        <p
+                            style="color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">
+                            CEO & Founder</p>
+                    </div>
+                    <div class="team-card fade-in delay-1">
+                        <div class="team-photo">
+                            <img src="../assets/images/Our Story-imgs/Dr. Sarah Green.jpg" alt="Sarah Green">
+                        </div>
+                        <h4>Dr. Sarah Green</h4>
+                        <p
+                            style="color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">
+                            Chief Botanical Officer</p>
+                    </div>
+                    <div class="team-card fade-in delay-2">
+                        <div class="team-photo">
+                            <img src="../assets/images/Our Story-imgs/Maya Chen.jpg" alt="Maya Chen">
+                        </div>
+                        <h4>Maya Chen</h4>
+                        <p
+                            style="color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">
+                            Head of Hardware</p>
+                    </div>
+                    <div class="team-card fade-in delay-3">
+                        <div class="team-photo">
+                            <img src="../assets/images/Our Story-imgs/Kevin Park.jpg" alt="Kevin Park">
+                        </div>
+                        <h4>Kevin Park</h4>
+                        <p
+                            style="color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">
+                            Community Director</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Testimonials -->
+        <section class="alternate-bg section-padding">
+            <div class="container">
+                <div class="section-title" style="text-align: center;">
+                    <h2>Grower Stories</h2>
+                </div>
+                <div class="testimonial-grid" style="margin-top: 3rem;">
+                    <div class="testi-card fade-in">
+                        <div class="testi-header">
+                            <img src="../assets/images/Our Story-imgs/Maya Chen.jpg" alt="User" class="testi-avatar">
+                            <div>
+                                <strong>Priya S.</strong>
+                                <br><small>Mumbai</small>
+                            </div>
+                        </div>
+                        <p>"My kitchen finally feels alive. I'm harvesting basil every single day! Effortless and
+                            beautiful."</p>
+                    </div>
+                    <div class="testi-card fade-in delay-1">
+                        <div class="testi-header">
+                            <img src="../assets/images/Our Story-imgs/Kevin Park.jpg" alt="User" class="testi-avatar">
+                            <div>
+                                <strong>Vikram R.</strong>
+                                <br><small>Bangalore</small>
+                            </div>
+                        </div>
+                        <p>"As a techie, I love the IoT features. As a cook, I love the flavor. It's a win-win for my
+                            apartment."</p>
+                    </div>
+                    <div class="testi-card fade-in delay-2">
+                        <div class="testi-header">
+                            <img src="../assets/images/Our Story-imgs/Dr. Sarah Green.jpg" alt="User" class="testi-avatar">
+                            <div>
+                                <strong>Ananya D.</strong>
+                                <br><small>Delhi</small>
+                            </div>
+                        </div>
+                        <p>"The best investment for my health. Pesticide-free greens right on my windowsill."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section-wrapper section-padding">
+            <div class="cta-internal-container">
+                <div class="cta-wrap fade-in" style="width: 100%;">
+                    <h2>Ready to Harvest Happiness?</h2>
+                    <p style="margin-bottom: 3rem;">Join 50,000+ urban farmers and start your soil-free journey today.
+                    </p>
+                    <div class="cta-btns">
+                        <a href="shop.html" class="btn btn-secondary"
+                            style="background: white; color: var(--primary); display: inline-flex; align-items: center; justify-content: center;">Customize
+                            My Setup</a>
+                        <a href="community.html" class="btn btn-outline"
+                            style="border-color: white; color: white; display: inline-flex; align-items: center; justify-content: center;">Join
+                            the Movement</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand + Stats + Social -->
+                <div class="footer-col footer-col-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="30" height="30">
+                            <defs>
+                                <linearGradient id="ftrGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#81C784;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="45" fill="rgba(255,255,255,0.05)" />
+                            <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70"
+                                stroke="#81C784" stroke-width="8" fill="none" stroke-linecap="round" />
+                            <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#ftrGrad2)" />
+                            <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#ftrGrad2)" opacity="0.6" />
+                        </svg>
+                        <span>Plantora</span>
+                    </a>
+                    <p class="footer-tagline">Sustainable gardening for the modern urban home. Helping you harvest
+                        happiness twice as fast with zero waste.</p>
+                    <div class="footer-stats">
+                        <div class="footer-stat"><span class="footer-stat-num">50K+</span><span
+                                class="footer-stat-label">Active Growers</span></div>
+                        <div class="footer-stat"><span class="footer-stat-num">12M+</span><span
+                                class="footer-stat-label">Litres Saved</span></div>
+                        <div class="footer-stat"><span class="footer-stat-num">100+</span><span
+                                class="footer-stat-label">Cities Reached</span></div>
+                    </div>
+                    <p class="footer-community-heading">Join Our Growing Community</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 4s-1 1-4 1 5-2 5-2c-.78 2.4-2.59 4.31-4.85 5.31C19.83 21 7 21 7 21a11 11 0 0 1-7-2c1 0 2 0 3 0 5 0 9-3 9-3 0 0 1-1 1-1-5 1-8-3-8-3 0 0 1 0 2 0 4 0 7-2 7-2 0 0-1-1-1-1-4-1-6-5-6-5 0 0 1 0 2 0 3 1 6 0 6 0 0 0-3-1-4-4-4-4 0 0 1 0 2 0 3 1 5-2 5-2z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z">
+                                </path>
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li class="footer-dropdown">
+                            <a href="javascript:void(0)">Home <small style="font-size:0.6rem;">&#9660;</small></a>
+                            <ul class="footer-dropdown-menu">
+                                <li><a href="../index.html">Home V-01</a></li>
+                                <li><a href="index-v2.html">Home V-02</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="grow-methods.html">Methods</a></li>
+                        <li><a href="guides.html">Guides</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Support -->
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="guides.html">Learning Center</a></li>
+                        <li><a href="contact.html">Help Desk</a></li>
+                        <li><a href="login.html">My Account</a></li>
+                        <li><a href="404.html">Report a Bug</a></li>
+                        <li><a href="event-registration.html">Events</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Newsletter -->
+                <div class="footer-col footer-col-newsletter">
+                    <h4>Newsletter</h4>
+                    <p class="newsletter-desc">Get growing tips, new product launches and community updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button class="btn btn-secondary" type="submit">Join</button>
+                    </form>
+                    <p class="newsletter-micro">No spam. Just growing tips.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Plantora. Harvest happiness at home.</p>
+                <div class="footer-bottom-links">
+                    <a href="404.html" class="error-footer-link">Broken Link? Report 404</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
