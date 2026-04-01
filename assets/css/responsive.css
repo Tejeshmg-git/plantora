@@ -15,6 +15,32 @@
     }
 }
 
+/* 💻 Compact Desktop Header Optimization (1024px - 1280px) */
+@media (min-width: 1024px) and (max-width: 1280px) {
+    .container {
+        width: 95% !important;
+        max-width: 1200px !important;
+    }
+    .nav {
+        gap: 0.7rem !important;
+    }
+    .nav a {
+        font-size: 0.88rem !important;
+        padding-inline: 4px !important;
+    }
+    .logo {
+        font-size: 1.3rem !important;
+        gap: 0.5rem !important;
+    }
+    .nav-actions {
+        gap: 0.6rem !important;
+    }
+    .icon-btn {
+        width: 30px !important;
+        height: 30px !important;
+    }
+}
+
 /* 💻 Tablet & Below (Strictly below 1024px) */
 @media (max-width: 1023px) {
 
@@ -99,6 +125,36 @@
 
     .btn {
         width: 100%;
+        white-space: nowrap; /* Revert to nowrap since we optimized the padding to fit it */
+        height: auto;
+        min-height: 48px;
+        padding-inline: 15px !important;
+        font-size: 0.95rem;
+    }
+
+    .refer-box {
+        gap: 0.5rem !important;
+    }
+
+    .refer-box .btn {
+        width: auto !important;
+        min-width: 0 !important;
+        padding: 0.6rem 0.8rem !important;
+        font-size: 0.8rem !important;
+    }
+
+    .refer-box input {
+        padding-inline-start: 0.8rem !important;
+        font-size: 0.8rem !important;
+    }
+
+    .cta-internal-container {
+        padding-inline: 15px !important;
+    }
+
+    .cta-wrap {
+        padding: 4rem 15px !important;
+        border-radius: 20px !important;
     }
 
     /* Component Centering & Narrowing Fix */
@@ -180,6 +236,54 @@
         inset-inline-start: auto !important;
         margin: 0 !important;
     }
+
+    /* 🏷️ Card Tag Alignment Fix (Below 1024px) */
+    .guide-card div[style*="display: flex"] {
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    .guide-card .tag {
+        margin-inline: auto !important;
+    }
+
+    /* 🏷️ Filter Tags Alignment Fix (Below 1024px) */
+    #filter-tags {
+        justify-content: center !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    .container[style*="justify-content: space-between"][style*="padding: 4rem 0 2rem"] {
+        justify-content: center !important;
+        text-align: center !important;
+    }
+
+    /* 🏷️ Bible CTA Alignment Fix (Below 1024px) */
+    .bible-cta-box {
+        grid-template-columns: 1fr !important;
+        text-align: center !important;
+        padding: 3rem 1.5rem !important;
+        gap: 3rem !important;
+    }
+
+    .bible-cta-content-col {
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    .bible-cta-content-col .mini-badge {
+        margin-inline: auto !important;
+    }
+
+    .bible-cta-form {
+        margin-inline: auto !important;
+    }
+
+    .bible-cta-content-col h2,
+    .bible-cta-content-col p {
+        text-align: center !important;
+    }
 }
 
 /* ── Typography & Small Screens ── */
@@ -220,9 +324,13 @@
     }
 
     /* Prevent Images from breaking layout */
-    img {
+    img:not(.guide-img-container img) {
         max-width: 100% !important;
         height: auto !important;
+    }
+
+    .guide-img-container img {
+        height: 100% !important; /* Protect card cover heights */
     }
 
     .story-hero h1,
@@ -514,12 +622,14 @@
         padding-inline: 10px !important;
     }
 
-    .logo {
+    .logo,
+    .footer-logo {
         gap: 0.4rem !important;
         font-size: 1.2rem !important;
     }
 
-    .logo svg {
+    .logo svg,
+    .footer-logo svg {
         width: 24px !important;
         height: 24px !important;
     }

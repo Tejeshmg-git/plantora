@@ -39,6 +39,30 @@
             padding: 2rem;
             flex: 1;
         }
+
+        @media (max-width: 767px) {
+            .event-card {
+                flex-direction: column;
+            }
+            .event-date {
+                min-width: 100%;
+                padding: 1.5rem;
+                flex-direction: row;
+                gap: 0.5rem;
+                justify-content: center;
+                align-items: center;
+            }
+            .event-date span {
+                line-height: 1;
+            }
+            .event-info {
+                padding: 1.5rem;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+        }
     </style>
     <link rel="icon" type="image/svg+xml" href="../assets/images/icons/plantora_logo.svg">
 </head>
@@ -237,7 +261,7 @@
                 </div>
             </div>
             <div class="event-card fade-in delay-1">
-                <div class="event-date">
+                <div class="event-date" style="background: #009688;">
                     <span style="font-weight: 800; font-size: 2rem;">12</span>
                     <span>NOV</span>
                 </div>

@@ -36,19 +36,7 @@
             z-index: 2;
         }
 
-        .timeline-container {
-            position: relative;
-            padding: 4rem 0;
-        }
-
-        .timeline-step {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-            margin-bottom: 4rem;
-            align-items: center;
-            text-align: center;
-        }
+        .timeline-container { position: relative; padding: 4rem 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; align-items: start; } .timeline-container::before { content: ''; position: absolute; top: calc(4rem + 30px); left: 12.5%; right: 12.5%; height: 2px; background: rgba(46, 125, 50, 0.2); z-index: 0; } .timeline-step { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 0; align-items: center; text-align: center; position: relative; z-index: 1; } @media (max-width: 1023px) { .timeline-container { grid-template-columns: repeat(4, 1fr); } } @media (max-width: 900px) { .timeline-container { grid-template-columns: repeat(2, 1fr); gap: 3rem 2rem; } .timeline-container::before { display: none; } .timeline-step { margin-bottom: 0; } } @media (max-width: 767px) { .timeline-container { grid-template-columns: 1fr; } .timeline-step { margin-bottom: 3rem; } }
 
         .timeline-num {
             width: 60px;
@@ -79,7 +67,7 @@
         <div class="container">
             <a href="../index.html" class="logo">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32"
-                    style="margin-inline-end: 10px; vertical-align: middle;">
+                    style="vertical-align: middle;">
                     <defs>
                         <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
                             <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
@@ -237,7 +225,7 @@
                     <div class="timeline-step fade-in">
                         <div class="timeline-num">01</div>
                         <div>
-                            <h3>Incubation (Days 1-3)</h3>
+                            <h3>Incubation<br>(Days 1-3)</h3>
                             <p>Seeds are placed in pods. Smart irrigation kicks in to maintain perfect moisture levels.
                                 No action required.</p>
                         </div>
@@ -245,7 +233,7 @@
                     <div class="timeline-step fade-in delay-1">
                         <div class="timeline-num">02</div>
                         <div>
-                            <h3>The Sprout (Days 4-7)</h3>
+                            <h3>The Sprout<br>(Days 4-7)</h3>
                             <p>First greens emerge. Full-spectrum LED lights activate automatically to mimic optimal
                                 morning sunlight.</p>
                         </div>
@@ -253,7 +241,7 @@
                     <div class="timeline-step fade-in delay-2">
                         <div class="timeline-num">03</div>
                         <div>
-                            <h3>Acceleration (Days 8-20)</h3>
+                            <h3>Acceleration<br>(Days 8-20)</h3>
                             <p>Fast growth phase. The nutrient-rich water recirculates every hour, feeding the roots
                                 directly for 2x faster growth.</p>
                         </div>
@@ -261,7 +249,7 @@
                     <div class="timeline-step fade-in delay-3">
                         <div class="timeline-num">04</div>
                         <div>
-                            <h3>Harvest Day (Day 21+)</h3>
+                            <h3>Harvest Day<br>(Day 21+)</h3>
                             <p>Ready to plate. Clip what you need for your salad or sandwich. The plant continues to
                                 grow for multiple harvests.</p>
                         </div>
@@ -345,18 +333,17 @@
                 <!-- Col 1: Brand + Stats + Social -->
                 <div class="footer-col footer-col-brand">
                     <a href="../index.html" class="footer-logo">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="30" height="30">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32" style="vertical-align: middle;">
                             <defs>
-                                <linearGradient id="ftrGrad7" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" style="stop-color:#81C784;stop-opacity:1" />
-                                    <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+                                <linearGradient id="leafGradientFtr" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#1b5e20;stop-opacity:1" />
                                 </linearGradient>
                             </defs>
-                            <circle cx="50" cy="50" r="45" fill="rgba(255,255,255,0.05)" />
-                            <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70"
-                                stroke="#81C784" stroke-width="8" fill="none" stroke-linecap="round" />
-                            <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#ftrGrad7)" />
-                            <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#ftrGrad7)" opacity="0.6" />
+                            <circle cx="50" cy="50" r="45" fill="#f1f8e9" />
+                            <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70" stroke="#2e7d32" stroke-width="8" fill="none" stroke-linecap="round" />
+                            <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#leafGradientFtr)" />
+                            <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#leafGradientFtr)" opacity="0.6" />
                         </svg>
                         <span>Plantora</span>
                     </a>

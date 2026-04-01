@@ -59,9 +59,7 @@
     background: var(--bg-card);
 }
 
-[dir="rtl"] .logo svg {
-    margin-inline-end: 10px !important;
-}
+
 
 [dir="rtl"] .nav {
     direction: rtl;
@@ -501,7 +499,7 @@ section {
     display: flex;
     align-items: center;
     gap: 0.8rem;
-    font-size: 1.6rem;
+    font-size: 25.6px !important;
     font-weight: 700;
     color: var(--primary);
     text-decoration: none;
@@ -604,6 +602,14 @@ section {
     opacity: 1;
     color: var(--primary);
     transform: translateY(-2px);
+}
+
+.nav .icon-btn {
+    padding: 0 !important;
+}
+
+.nav .icon-btn::after {
+    display: none !important;
 }
 
 .menu-toggle {
@@ -1243,10 +1249,10 @@ section {
 .footer-logo {
     display: flex !important;
     align-items: center;
-    gap: 10px;
-    color: white;
+    gap: 0.8rem;
+    color: var(--primary) !important;
     text-decoration: none;
-    font-size: 1.35rem;
+    font-size: 25.6px !important;
     font-weight: 700;
     font-family: 'Poppins', sans-serif;
     margin-bottom: 12px;
@@ -1259,13 +1265,14 @@ section {
 .footer-logo svg {
     display: block;
     flex-shrink: 0;
+    width: 32px !important;
+    height: 32px !important;
 }
 
 .footer-logo span {
-    display: block;
+    display: inline-block;
+    line-height: 1;
     white-space: nowrap;
-    transform: translateY(1px);
-    /* Optical centering refinement */
 }
 
 .footer-logo:hover {
@@ -1894,9 +1901,7 @@ section {
 }
 
 /* Restoring essential RTL overrides with logical properties */
-.logo svg {
-    margin-inline-end: 10px !important;
-}
+
 
 .nav-item-dropdown a small {
     margin-inline-start: 2px !important;

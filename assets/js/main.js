@@ -342,4 +342,53 @@ document.addEventListener('DOMContentLoaded', () => {
             alert("Universal filters coming soon! Use the category tags for quick filtering.");
         });
     }
+
+    // --- 13. Mobile 320px Action Relocation ---
+    function relocateActionsForTinyScreens() {
+        const navActions = document.querySelector('.nav-actions');
+        const nav = document.querySelector('.nav');
+        if (!navActions || !nav) return;
+
+        const themeToggle = document.getElementById('theme-toggle');
+        const langToggle = document.getElementById('lang-toggle');
+        const cartBtn = document.querySelector('a[aria-label="View Cart"]');
+        const menuToggle = document.getElementById('menu-toggle');
+
+        if (!themeToggle || !langToggle || !cartBtn || !menuToggle) return;
+
+        const isTiny = window.matchMedia('(max-width: 320px)').matches;
+
+        if (isTiny) {
+            // Move into nav if not already there
+            let mobileContainer = nav.querySelector('.tiny-mobile-actions');
+            if (!mobileContainer) {
+                mobileContainer = document.createElement('div');
+                mobileContainer.className = 'tiny-mobile-actions';
+                mobileContainer.style.display = 'flex';
+                mobileContainer.style.justifyContent = 'center';
+                mobileContainer.style.gap = '15px';
+                mobileContainer.style.marginBottom = '1rem';
+                mobileContainer.style.paddingBottom = '1rem';
+                mobileContainer.style.borderBottom = '1px solid rgba(150, 150, 150, 0.2)';
+                nav.insertBefore(mobileContainer, nav.firstChild);
+            }
+            if (themeToggle && themeToggle.parentElement !== mobileContainer) mobileContainer.appendChild(themeToggle);
+            if (langToggle && langToggle.parentElement !== mobileContainer) mobileContainer.appendChild(langToggle);
+            if (cartBtn && cartBtn.parentElement !== mobileContainer) mobileContainer.appendChild(cartBtn);
+        } else {
+            // Move back to nav-actions exactly
+            if (themeToggle && themeToggle.parentElement !== navActions) {
+                navActions.insertBefore(themeToggle, navActions.firstElementChild);
+            }
+            if (langToggle && langToggle.parentElement !== navActions) {
+                navActions.insertBefore(langToggle, navActions.children[1]);
+            }
+            if (cartBtn && cartBtn.parentElement !== navActions) {
+                navActions.insertBefore(cartBtn, menuToggle.nextSibling);
+            }
+        }
+    }
+
+    window.addEventListener('resize', relocateActionsForTinyScreens);
+    relocateActionsForTinyScreens();
 });

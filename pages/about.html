@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     <link rel="icon" type="image/svg+xml" href="../assets/images/icons/plantora_logo.svg">
     <style>
-        /* ✅ 1. Mobile-First Base Styles (Mobile < 768px) */
+        /* Ã¢Å“â€¦ 1. Mobile-First Base Styles (Mobile < 768px) */
         :root {
             --section-gap: 48px;
             --container-max: 1250px;
@@ -121,7 +121,7 @@
 
         .stats-cards {
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4rem;
             gap: 1.5rem;
             width: 100%;
         }
@@ -318,7 +318,7 @@
 
 
 
-        /* ? 2. Tablet Layout (768px – 1024px) */
+        /* ? 2. Tablet Layout (768px Ã¢â‚¬â€œ 1024px) */
         @media (min-width: 768px) {
             :root {
                 --section-gap: 64px;
@@ -329,29 +329,112 @@
                 font-size: 3.5rem;
             }
 
-            .header .container {
-                display: flex;
-                flex-wrap: nowrap;
-                align-items: center;
-                justify-content: space-between;
-                gap: 2rem;
-            }
-
-            .nav {
-                flex-shrink: 0;
-                white-space: nowrap;
-            }
-
             .founder-section {
-                display: grid;
-                grid-template-columns: 1fr 1fr;
+                display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4rem;
                 align-items: center;
                 gap: 4rem;
             }
         }
 
+        /* 💻 Tablet Landscape (1024px-1100px) — Side-by-side for Our Roots & Our Purpose */
+        @media (min-width: 1024px) and (max-width: 1100px) {
+            .founder-section {
+                display: grid !important;
+                grid-template-columns: 40% 1fr !important;
+                align-items: center !important;
+                gap: 2.5rem !important;
+                text-align: start !important;
+            }
+
+            .founder-content {
+                align-items: flex-start !important;
+                text-align: start !important;
+            }
+
+            .founder-img-wrap {
+                max-height: 420px;
+            }
+
+            .founder-img-wrap img {
+                max-height: 420px;
+                object-position: center 15%;
+            }
+
+            .quote-block {
+                font-size: 0.92rem;
+            }
+
+            .mission-grid {
+                display: grid !important;
+                grid-template-columns: 1fr 1fr !important;
+                align-items: center !important;
+                gap: 2.5rem !important;
+                text-align: start !important;
+            }
+
+            .mission-text {
+                align-items: flex-start !important;
+                text-align: start !important;
+            }
+
+            .mission-text h2,
+            .mission-text p {
+                text-align: start !important;
+            }
+
+            .stats-cards {
+                display: grid !important;
+                grid-template-columns: 1fr 1fr !important;
+                gap: 1.5rem !important;
+            }
+
+            .tech-grid,
+            .testimonial-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .values-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 2rem;
+            }
+
+            .timeline-container {
+                flex-direction: row;
+                border-left: none;
+                padding-top: 3rem;
+                gap: 0;
+            }
+
+            .timeline-item {
+                flex: 1;
+                padding-inline-start: 0;
+                padding-top: 2rem;
+                border-left: none;
+                border-top: 2px solid var(--border-color);
+                text-align: center;
+                padding-bottom: 0;
+            }
+
+            .timeline-item::before {
+                left: 50%;
+                top: -9px;
+                transform: translateX(-50%);
+            }
+
+            .cta-btns {
+                flex-direction: row;
+                max-width: none;
+                justify-content: center;
+            }
+        }
+
         /* ? 3. Laptop & Desktop Layout (>1024px) */
-        @media (min-width: 1024px) {
+        @media (min-width: 1101px) {
             :root {
                 --section-gap: 80px;
                 --grid-gap: 40px;
@@ -359,33 +442,47 @@
 
             .mission-grid {
                 display: grid;
-                grid-template-columns: 60% 40%;
-                gap: 5rem;
+                grid-template-columns: 1fr 1fr;
                 align-items: center;
+                gap: 5rem;
+                text-align: start;
             }
 
             .mission-text {
                 display: flex;
                 flex-direction: column;
-                align-items: center;
-                text-align: center;
+                align-items: flex-start;
+                text-align: start;
             }
 
             .mission-text h2,
             .mission-text p {
-                text-align: center !important;
+                text-align: start !important;
+            }
+
+            .stats-cards {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 1.5rem;
             }
 
             [dir="rtl"] .mission-text,
             [dir="rtl"] .mission-text h2,
             [dir="rtl"] .mission-text p {
-                text-align: center !important;
+                text-align: start !important;
             }
 
             .founder-section {
+                display: grid;
                 grid-template-columns: 45% 55%;
                 align-items: center;
                 gap: 4rem;
+                text-align: start;
+            }
+
+            .founder-content {
+                align-items: flex-start;
+                text-align: start;
             }
 
             .founder-img-wrap {
@@ -450,7 +547,7 @@
         <div class="container">
             <a href="../index.html" class="logo">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32"
-                    style="margin-inline-end: 10px; vertical-align: middle;">
+                    style="vertical-align: middle;">
                     <defs>
                         <linearGradient id="leafGradientAboutHeader" x1="0%" y1="0%" x2="100%" y2="100%">
                             <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
@@ -551,7 +648,7 @@
                     <div class="quote-block">
                         "Nature shouldn't be a destination you visit on weekends. It should be the first thing you see
                         when you wake up in your kitchen."
-                        <br><br><strong>— Arjun Mehta, Founder</strong>
+                        <br><br><strong>Arjun Mehta, Founder</strong>
                     </div>
                     <p>Together with Dr. Sarah Green, they engineered a system that removes the complexity of soil and
                         replaces it with intelligent, automated nutrition.</p>
@@ -666,7 +763,7 @@
             <div class="container">
                 <div class="section-title" style="text-align: center;">
                     <h2>The Science of Growing</h2>
-                    <p style="max-width: 700px; margin: 0 auto;">Our secret isn't just magic—it's engineering. We've
+                    <p style="max-width: 700px; margin: 0 auto;">Our secret isn't just magicÃ¢â‚¬â€it's engineering. We've
                         optimized the plant lifecycle for speed, health, and flavor.</p>
                 </div>
                 <div class="tech-grid" style="margin-top: 4rem;">
@@ -806,18 +903,17 @@
                 <!-- Col 1: Brand + Stats + Social -->
                 <div class="footer-col footer-col-brand">
                     <a href="../index.html" class="footer-logo">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="30" height="30">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32" style="vertical-align: middle;">
                             <defs>
-                                <linearGradient id="ftrGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" style="stop-color:#81C784;stop-opacity:1" />
-                                    <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+                                <linearGradient id="leafGradientFtr" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#1b5e20;stop-opacity:1" />
                                 </linearGradient>
                             </defs>
-                            <circle cx="50" cy="50" r="45" fill="rgba(255,255,255,0.05)" />
-                            <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70"
-                                stroke="#81C784" stroke-width="8" fill="none" stroke-linecap="round" />
-                            <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#ftrGrad2)" />
-                            <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#ftrGrad2)" opacity="0.6" />
+                            <circle cx="50" cy="50" r="45" fill="#f1f8e9" />
+                            <path d="M40 70 V30 H60 C70 30 75 40 70 50 C65 60 55 55 50 55 C45 55 40 60 40 70" stroke="#2e7d32" stroke-width="8" fill="none" stroke-linecap="round" />
+                            <path d="M50 30 Q70 10 90 30 Q70 50 50 30" fill="url(#leafGradientFtr)" />
+                            <path d="M50 30 Q30 10 10 30 Q30 50 50 30" fill="url(#leafGradientFtr)" opacity="0.6" />
                         </svg>
                         <span>Plantora</span>
                     </a>
